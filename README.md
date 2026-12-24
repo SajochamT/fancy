@@ -10,14 +10,7 @@
 
 ## 서비스 흐름
 
-```mermaid
-flowchart LR
-    A[이상형 테스트 12문제] --> B[얼굴 + 성격 취향 학습]
-    B --> C[AI 상대 추천]
-    C --> D[서울 동네 데이트와 대화]
-    D --> E[데이트 취향 · 궁합 계산]
-    E --> F[연애 포트폴리오]
-```
+![서비스 흐름](images/service-flow.png)
 
 ## 팀원과 역할
 
@@ -48,6 +41,7 @@ i-fancy-you/
 ├── seonju/
 ├── taewoo/
 ├── jiyeon/
+├── images/           README에 쓰는 그림
 ├── CONTRIBUTING.md   협업 규칙
 └── README.md
 ```
