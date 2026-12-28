@@ -54,8 +54,9 @@
 ## 실행 방법
 
 1. `pip install -r requirements.txt`
-2. `date_demand_lgbm.txt`(1.9MB)를 이재혁에게 받아 이 폴더에 둡니다. 협업 규칙에 따라 모델 파일은 저장소에 올리지 않았습니다.
-3. `python predict.py`
+2. `python predict.py`
+
+학습된 모델은 `date_demand_lgbm.txt`(1.9MB)입니다. `predict.py`와 같은 폴더에 두면 됩니다.
 
 Python 3.14에서 확인했습니다. 다른 입력은 `python predict.py 입력.json`으로 넣습니다.
 

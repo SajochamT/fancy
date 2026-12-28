@@ -17,7 +17,7 @@ HERE = Path(__file__).resolve().parent
 def predict(row, model_path=HERE / "date_demand_lgbm.txt"):
     """row: 입력 34칸(dict). 돌려주는 값: 분기 전체의 20·30대 주말 결제 건수"""
     if not Path(model_path).exists():
-        raise FileNotFoundError(f"모델 파일이 없습니다: {model_path}\n이재혁에게 받아 predict.py와 같은 폴더에 두세요.")
+        raise FileNotFoundError(f"모델 파일이 없습니다: {model_path}\npredict.py와 같은 폴더에 두세요.")
     model = lgb.Booster(model_str=Path(model_path).read_text(encoding="utf-8"))
     missing = [c for c in model.feature_name() if c not in row]
     if missing:
