@@ -1,0 +1,3 @@
+*.parquet -text
+*.csv -text
+*.json -text
