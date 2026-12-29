@@ -1,0 +1,9 @@
+{
+  "character": "여01",
+  "stage": "썸",
+  "history": [
+    {"role": "user", "content": "나 왔어! 많이 기다렸어?"},
+    {"role": "assistant", "content": "아니, 나도 방금 왔어! 오는 길 안 추웠어?"}
+  ],
+  "message": "괜찮았어. 우리 밥부터 먹을까?"
+}
